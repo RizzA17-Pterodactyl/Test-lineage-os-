@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <!-- Device Tree Samsung Galaxy A31 -->
+  <project path="device/samsung/a31" name="Galaxy-MT6768/android_device_samsung_a31" remote="github" revision="lineage-19.1" />
+
+  <!-- Kernel Source MT6768 -->
+  <project path="kernel/samsung/a31" name="Galaxy-MT6768/android_kernel_samsung_a31" remote="github" revision="lineage-19.1" />
+
+  <!-- Vendor Blobs Samsung Galaxy A31 -->
+  <project path="vendor/samsung/a31" name="Galaxy-MT6768/proprietary_vendor_samsung_a31" remote="github" revision="lineage-19.1" />
+</manifest>
